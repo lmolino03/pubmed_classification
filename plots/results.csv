@@ -1,0 +1,6 @@
+Model,Parameter,F1 Score
+Logistic Regression,regParam=0.01,0.7134442983151997
+Logistic Regression,regParam=0.1,0.7293623290746988
+Logistic Regression,regParam=0.5,0.692021191812766
+Random Forest,trees=10,0.31836282426995066
+Random Forest,trees=30,0.38467267187323717
